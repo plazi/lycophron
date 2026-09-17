@@ -394,14 +394,10 @@ wheels = [
 
 [[package]]
 name = "inveniordm-py"
-version = "0.2.0"
-source = { registry = "https://pypi.org/simple" }
+version = "0.1.1"
+source = { git = "https://github.com/julia-sprenger/inveniordm-py?branch=add%2Fcommunities#2c21a085189962ce875a6a492e513031d21b752f" }
 dependencies = [
     { name = "requests" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/ea/08/5e2774d46f1214959fdb7281e5ae714e99ed7c459267358f7ce2a969be38/inveniordm_py-0.2.0.tar.gz", hash = "sha256:0b8bd6c87181eb3255bb062904017a25d07a5f59a1f71d84912721fb849dd402", size = 7760, upload-time = "2026-12-14T15:23:54.245Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/57/c8/424c9c34cd8eff68c10f02a23eb8802e324a856948308987ed53d77e5caf/inveniordm_py-0.2.0-py3-none-any.whl", hash = "sha256:a41288bd8686f2e095cf461a87d71050999eeee4ee21c0882bd52a5599e5bc37", size = 11348, upload-time = "2026-12-14T15:23:53.552Z" },
 ]
 
 [[package]]
@@ -469,7 +465,7 @@ requires-dist = [
     { name = "click", specifier = ">=8.5.1" },
     { name = "colorlog", specifier = ">=6.12.0,<7.0.0" },
     { name = "idutils", specifier = ">=1.7.2" },
-    { name = "inveniordm-py", specifier = ">=0.2.0" },
+    { name = "inveniordm-py", git = "https://github.com/julia-sprenger/inveniordm-py?branch=add%2Fcommunities" },
     { name = "jinja2", specifier = ">=3.1.6" },
     { name = "marshmallow", specifier = ">=3.26.2,<4.0.0" },
     { name = "pywin32", marker = "sys_platform == 'win32'", specifier = ">=312" },
