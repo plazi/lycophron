@@ -1,5 +1,5 @@
 #
-# Copyright (C) 2023 CERN.
+# Copyright (C) 2023-2026 CERN.
 #
 # Lycophron is free software; you can redistribute it and/or modify it
 # under the terms of the MIT License; see LICENSE file for more details.
@@ -402,7 +402,7 @@ class RecordRow(Schema):
 
             if key_of_prefix and field in base_definitions.get(key_of_prefix, []):
                 target_field = f"{key_of_prefix}:{field}"
-                if key_of_prefix in ["thesis"]:
+                if key_of_prefix == "thesis":
                     output[prefix] = value
                 else:
                     output[prefix][field] = value
